@@ -1,0 +1,23 @@
+
+.form{
+  width: 30%;
+  margin: auto;
+  margin-top: 50px;
+  height: 100px;
+  
+}
+
+.checkbox{
+  display: flex;
+  justify-content: space-between;
+
+}
+.generate{
+  width: 100%;
+}
+.copy{
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
